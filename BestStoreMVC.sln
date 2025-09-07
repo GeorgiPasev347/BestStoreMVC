@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BestStoreMVC", "BestStoreMVC\BestStoreMVC.csproj", "{52758DF6-065D-4C70-92D2-DBC372EACEAB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52758DF6-065D-4C70-92D2-DBC372EACEAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52758DF6-065D-4C70-92D2-DBC372EACEAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52758DF6-065D-4C70-92D2-DBC372EACEAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52758DF6-065D-4C70-92D2-DBC372EACEAB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {657D6675-7271-41CD-BB4B-2F8C3E6BB58D}
+	EndGlobalSection
+EndGlobal
